@@ -211,43 +211,9 @@ method="POST"
 <span class="small-muted">I agree to Terms & Privacy.</span>
 </label>
 
-<label>
-<div class="small-muted">Payment Status</div>
-<select name="payment_status" required>
-<option value="">Select one</option>
-<option value="Paid via payment link">Paid via payment link</option>
-<option value="Paid manually (link failed)">Paid manually (link failed)</option>
-<option value="Not yet paid – will pay after submit">Not yet paid</option>
-</select>
-</label>
-
 <button type="submit" class="btn">Submit Application</button>
 </form>
-
-
-<div style="margin-top:20px;">
-<h3>Tribute / Payment Options</h3>
-<a class="btn" href="https://www.paypal.com/paypalme/REMarty28" target="_blank">PayPal</a>
-<a class="btn" href="https://venmo.com/Dan-Chwalibog" target="_blank">Venmo</a>
-<a class="btn" href="https://buy.apple.com/?phone=+13045215693" target="_blank">Apple Pay</a>
-<a class="btn" href="https://pay.chime.com/+13045215693" target="_blank">Chime</a>
-</div>
  
-<div class="card" style="margin-top:16px;">
-<h3>Manual Payment (If Links Fail)</h3>
-<p class="small-muted">
-If a payment link does not open, you may send payment manually
-using the details below and then submit your application.
-</p>
-
-<ul class="small-muted">
-<li><strong>PayPal:</strong> paypal.me/REMarty28</li>
-<li><strong>Venmo:</strong> @Dan-Chwalibog</li>
-<li><strong>Apple Pay:</strong> +1 304-521-5693</li>
-<li><strong>Chime:</strong> +1 304-521-5693</li>
-</ul>
-</div>
-
 <script>
 document.getElementById("application-form").addEventListener("submit", function () {
 const data = new FormData(this);
